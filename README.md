@@ -4,17 +4,20 @@
 ETL pipeline tự động lấy data từ DummyJSON API, transform và lưu xuống CSV.
 
 ## Cấu trúc project
+
+```
 DE_Test/
 ├── main.py              # entrypoint, chạy toàn bộ pipeline
 ├── requirements.txt     # danh sách thư viện cần cài
 └── src/
-├── etl/
-│   ├── extract.py   # gọi API lấy data
-│   ├── transform.py # làm sạch, flatten data
-│   └── load.py      # lưu raw (JSON) và processed (CSV)
-└── utils/
-├── helpers.py   # hàm gọi API dùng chung
-└── logger.py    # logging config
+    ├── etl/
+    │   ├── extract.py   # gọi API lấy data
+    │   ├── transform.py # làm sạch, flatten data
+    │   └── load.py      # lưu raw (JSON) và processed (CSV)
+    └── utils/
+        ├── helpers.py   # hàm gọi API dùng chung
+        └── logger.py    # logging config
+```
 
 ## Data source
 [DummyJSON](https://dummyjson.com) — fake e-commerce API, gồm 3 bảng:
@@ -48,11 +51,11 @@ python main.py
 ```
 
 ## Output
-
+```
 data/
 ├── raw/          # data gốc từ API (JSON)
 └── processed/    # data đã transform (CSV)
-
+```
 
 ## Log
 Pipeline tự động ghi log vào `logs/pipeline.log`
