@@ -58,7 +58,9 @@ data/
 ```
 
 ## Log
+```
 Pipeline tự động ghi log vào `logs/pipeline.log`
 2026-05-27 09:03:18 | INFO | === BẮT ĐẦU EXTRACT ===
 2026-05-27 09:03:19 | INFO | Lấy được 194 products
 2026-05-27 09:03:20 | INFO | === TRANSFORM THÀNH CÔNG ===
+```
